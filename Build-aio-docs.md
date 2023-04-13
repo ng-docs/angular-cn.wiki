@@ -9,7 +9,6 @@
     ```sh
     git clone https://github.com/ng-docs/angular-cn.git --depth=1
     cd angular-cn/aio/
-    yarn
     yarn build
     ```
 
