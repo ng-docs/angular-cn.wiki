@@ -4,7 +4,7 @@
     docker run --rm --name node -it node:lts bash
     ```
 
-2. Download source and build `aio`
+2. Download source and build `aio` inside container
 
     ```sh
     git clone https://github.com/ng-docs/angular-cn.git --depth=1
